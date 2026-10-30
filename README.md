@@ -1,4 +1,4 @@
-# Hi 👋, I'm Gorn
+# Hi 👋, I'm Korn
 
 I'm a Software Engineer now studying Machine Learning at the master's level. I have a passion for backend development, problem-solving, and hands-on projects like IoT. I am always open to new experiences to further develop my skills.
 
